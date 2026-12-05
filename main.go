@@ -23,8 +23,8 @@ func aboutHadler(w http.ResponseWriter, r *http.Request)  {
 		renderTemplate(w, "about", nil)
 	}
 
-func helloHandler(w http.ResponseWriter, r *http.request)  {
-	vars := mux.vars(r)
+func helloHandler(w http.ResponseWriter, r *http.Request)  {
+	vars := mux.Vars(r)
 	name := vars["name"]
 	renderTemplate(w, "hello", map[string]string{"Name": name})
 }
